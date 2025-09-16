@@ -1,0 +1,75 @@
+/* General page style */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  margin: 0;
+}
+
+/* Score box */
+.score {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Question heading */
+#questionElement {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Options list */
+#questionList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  width: 300px;
+}
+
+#questionList li {
+  background: #fff;
+  padding: 12px 20px;
+  margin: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+#questionList li:hover {
+  background: #e5e5e5;
+  transform: scale(1.02);
+}
+
+/* Next button */
+#next {
+  padding: 10px 20px;
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+#next:hover {
+  background: #45a049;
+}
+#restart{
+   padding: 10px 20px;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+  background: #f44336;
+}
